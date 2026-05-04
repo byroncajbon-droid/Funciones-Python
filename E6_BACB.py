@@ -1,0 +1,19 @@
+import pyfiglet
+from colorama import init, Fore, Back, Style
+titulo = pyfiglet.figlet_format("Byron")
+print(Fore.CYAN + titulo + Style.RESET_ALL)
+init()
+print(Fore.BLUE + "Texto en color azul")
+
+#Funciones en python
+#Byron Bolaj
+
+def mean(*sample):
+    #Función que calcula la media de una muestra de números.
+    #Parámetros
+    #*sample: Secuencia de números separados por comas.
+    #Devuelve la media de los números en *sample. 
+    return sum(sample)/len(sample)
+
+print(mean(1, 2, 3, 4, 5))
+print(mean(2.3, 5.7, 6.8, 9.7, 12.1, 15.6))
